@@ -11,12 +11,62 @@ html {
 }
 
 body {
+
+  background-image: url("../img/background.jpg");
+  background-attachment: relative;
   font-size: 1.6rem;
 }
 
 img {
   max-width: 100%;
 }
+
+header{
+  display: flex;
+  justify-content: center;
+  background-color: black;
+  justify-content: space-around;
+  width: 140rem;
+  height: 10rem;
+  margin-left: 20rem;
+}
+.container{
+  max-width: 140rem;
+
+}
+header .container{
+  display: flex;
+
+}
+.navbar-logo a{
+  margin-top: 10px;
+  font-size: 4.5rem;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+.navbar-list{
+  
+  display: flex;
+  justify-content: end;
+  flex-direction: row;
+}
+.navbar-list li a{
+  list-style: none;
+  color: white;
+  padding-right: 2rem;
+  font-size: 2rem;
+}
+main .container{
+  background-color: white;
+  margin-left: 20rem;
+}
+main div h2{
+  justify-content: center;
+  font-weight: bold;
+}
+
+
 
 
 
