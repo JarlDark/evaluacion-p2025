@@ -1,0 +1,59 @@
+/* apply a natural box layout model to all elements, but allowing components to change */
+html {
+  box-sizing: border-box;
+  font-size: 62.5%;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+body {
+  font-size: 1.6rem;
+  background-image: url("../img/background.jpg");
+  background-position: center;
+  background-attachment: fixed;
+}
+
+img {
+  max-width: 100%;
+}
+main{
+  background-color: white;
+  margin: 0rem 22rem;
+  
+}
+.cards{
+  background-color: lightcyan;
+  display: flex;
+  justify-content: space-evenly;
+  border-radius: .9rem;
+  margin-top: 2rem;
+  margin-left: 2rem;
+  margin-right: 2rem;
+}
+
+.slum-img1{
+  width: 25rem;
+  padding-left: 2rem;
+}
+.slum-img2{
+  width: 30%;
+  padding-left: 2rem;
+}
+.h3-tittle{
+  margin: 0rem 3rem;
+}
+.blog-parrafo{
+  display: flex;
+  text-align: start;
+  align-items: center;
+  margin: 0rem 3rem;
+}
+.autor-fecha{
+  margin: 0rem 3rem;
+}
+
+
